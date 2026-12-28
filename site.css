@@ -11,12 +11,12 @@ svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stro
 h1,h2,h3,p,ol{margin:0}img{display:block;max-width:100%;height:auto}
 .wrap{width:min(84%,1200px);margin-inline:auto}
 .sky{background:linear-gradient(96deg,#fff5,transparent 70%),url(assets/sky.jpg) center/100% 100% no-repeat,#c5e5fc;overflow:clip}
-header,nav,.brand,.smallCTA,.download,.version,.tabs,.tabs button,.bar,.diagram,footer .wrap,.close,#release a{display:flex;align-items:center}
+header,nav,.brand,.smallCTA,.download,.tabs,.tabs button,.bar,.diagram,footer .wrap,.close,#release a{display:flex;align-items:center}
 header{height:100px;position:relative;z-index:2;justify-content:space-between}
 .brand{gap:11px;font-size:24px;font-weight:670;letter-spacing:-.058em;line-height:1.2}
 nav{gap:38px;position:absolute;left:50%;transform:translateX(-50%);font-size:15px;font-weight:520;white-space:nowrap}
 nav a:hover,footer button:hover,footer a:not(.brand):hover{text-decoration:underline;text-underline-offset:5px}
-.smallCTA,.version,.download,.tabs button,.window,.close{transition:transform .24s,box-shadow .24s,background .24s}
+.smallCTA,.download,.tabs button,.window,.close{transition:transform .24s,box-shadow .24s,background .24s}
 .smallCTA{background:#ffffffb5;padding:11px 19px;gap:9px;border:1px solid #ffffff9e;border-radius:100px;font-size:14px;font-weight:590}
 .smallCTA svg{stroke-width:2.1}
 .mobile{display:none}
@@ -24,18 +24,18 @@ nav a:hover,footer button:hover,footer a:not(.brand):hover{text-decoration:under
 .copy{z-index:1;padding-left:1.1%}
 .art{align-self:center;pointer-events:none;position:relative}
 .art img{width:109%;max-width:none;position:relative;left:-2.5%;margin-block:-5.5%}
-.version{border-radius:50px;border:1px solid #ffffff9e;background:#ffffff78;gap:9px;font-weight:540;font-size:13px;letter-spacing:-.014em;padding:6px 11px 6px 13px;color:#1a3349}
-.version i{height:7px;width:7px;border-radius:50%;background:#139463;box-shadow:0 0 0 3px #48c89926}
-.version svg{width:12px;height:12px;stroke-width:2.3}
-h1{font-weight:640;font-size:clamp(62px,7.08vw,102px);line-height:.97;letter-spacing:-.058em;word-spacing:.012em;margin:24px 0 25px -.045em}
+
+
+
+h1{font-weight:640;font-size:clamp(62px,7.08vw,102px);line-height:.97;letter-spacing:-.058em;word-spacing:.012em;margin:0 0 25px -.045em}
 .copy p{font-size:clamp(18px,1.5vw,21px);line-height:1.48;max-width:22.5em;letter-spacing:-.029em;color:#303d49;text-wrap:pretty}
 .action{display:flex;margin-top:33px}
 .download{border-radius:60px;background:#101114;color:white;gap:11px;line-height:1;padding:18px 29px 19px 25px;font-size:18px;font-weight:560;box-shadow:0 3px 6px #10294213,0 9px 20px #11283712}
 .download svg{width:24px;height:24px;margin-top:-3px}
 .specs{font-size:14px;color:#45525f;letter-spacing:-.016em;margin-top:16px;display:flex;align-items:center;gap:9px}
 .specs b{font-weight:600}
-@media(hover:hover){.download:hover,.smallCTA:hover,.version:hover{transform:translateY(-2px);background:white}.download:hover{background:#292b30;box-shadow:0 8px 22px #192f4f27}.window:hover{transform:translateY(-4px)}.tabs button:hover{background:#ffffff97}}
-.download:active,.version:active,.smallCTA:active{transform:scale(.98)}
+@media(hover:hover){.download:hover,.smallCTA:hover{transform:translateY(-2px);background:white}.download:hover{background:#292b30;box-shadow:0 8px 22px #192f4f27}.window:hover{transform:translateY(-4px)}.tabs button:hover{background:#ffffff97}}
+.download:active,.smallCTA:active{transform:scale(.98)}
 .benefits{display:grid;grid-template-columns:repeat(4,1fr);padding:28px 0 76px;border-bottom:1px solid var(--line)}
 .benefits div{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px}
 .benefits div+div{border-left:1px solid var(--line)}
@@ -97,8 +97,8 @@ nav.open{display:block}nav a{display:block;padding:13px 16px}
 @media(max-width:700px){
 header{height:72px}.brand{font-size:20px;gap:8px}.brand img{width:20px}.smallCTA{padding:8px 14px;font-size:13px;gap:6px}.mobile{margin-right:-8px}.wrap{width:89%}
 .sky{background-size:100% 100%,auto 100%;background-position:center,68% bottom}
-.hero{display:flex;flex-direction:column;gap:12px;text-align:center;padding:34px 0 11px}.copy{padding:0}.version{margin:auto;font-size:12px;padding:5px 10px 5px 12px}
-h1{font-size:clamp(51px,14.2vw,81px);margin:18px 0;line-height:1}.copy p{font-size:17px;max-width:380px;margin:0 auto;text-wrap:balance;line-height:1.45}.action,.specs{justify-content:center}.action{margin-top:23px}.specs{margin-top:12px;font-size:12px;gap:6px}
+.hero{display:flex;flex-direction:column;gap:12px;text-align:center;padding:34px 0 11px}.copy{padding:0}
+h1{font-size:clamp(51px,14.2vw,81px);margin:0 0 18px;line-height:1}.copy p{font-size:17px;max-width:380px;margin:0 auto;text-wrap:balance;line-height:1.45}.action,.specs{justify-content:center}.action{margin-top:23px}.specs{margin-top:12px;font-size:12px;gap:6px}
 .art{width:min(100%,425px);margin-top:5px}.art img{width:110%;margin:0;left:-4%}
 .benefits{padding:14px 0 50px;gap:33px 0}.benefits svg{width:27px;height:27px;margin-bottom:12px}.benefits h3{font-size:16px}.benefits p{font-size:12px;line-height:1.4;text-wrap:balance}
 h2{font-size:36px}.tabs{padding:4px;gap:0;margin-top:25px}.tabs button{padding:10px 12px;gap:5px;font-size:13px}.tabs svg{width:15px;height:15px}
