@@ -18,7 +18,7 @@ const tabs=Array.from(document.querySelectorAll('[role="tab"]'));
 const editor=$("#editor");
 const previews=[editor.cloneNode(), ...$("#views").content.querySelectorAll("img")];
 const captions=[
-  ["Project report.docx","Write a report, track edits and share it as a Word document."],
+  ["Project report.docx","Write a report, track edits and share it as a .docx file."],
   ["Sales review.xlsx","Compare sales, calculate totals and turn figures into charts."],
   ["Studio brochure.pdf","Edit text, highlight a passage or add your signature to a PDF."]
 ];
