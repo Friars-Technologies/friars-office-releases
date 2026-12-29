@@ -20,7 +20,8 @@ const previews=[editor.cloneNode(), ...$("#views").content.querySelectorAll("img
 const captions=[
   ["Project report.docx","Write a report, track edits and share it as a .docx file."],
   ["Sales review.xlsx","Compare sales, calculate totals and turn figures into charts."],
-  ["Studio brochure.pdf","Edit text, highlight a passage or add your signature to a PDF."]
+  ["Studio brochure.pdf","Edit text, highlight a passage or add your signature to a PDF."],
+  ["The next wave.pptx","Build a deck, animate your slides and present offline."]
 ];
 function select(index) {
   tabs.forEach((tab,i)=>{
@@ -38,7 +39,8 @@ tabs.forEach((tab,i)=>{
   tab.addEventListener("click",()=>select(i));
   tab.addEventListener("keydown",e=>{
     const n=tabs.length;
-    const index={Home:0,End:n-1,ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n}[e.key];
+    const vertical=matchMedia("(max-width:520px)").matches ? {ArrowUp:(i+n-2)%n,ArrowDown:(i+2)%n} : {};
+    const index={...vertical,Home:0,End:n-1,ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n}[e.key];
     if(index===undefined)return;
     e.preventDefault();select(index);tabs[index].focus();
   });

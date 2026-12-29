@@ -176,6 +176,15 @@ footer .wrap.legal{display:block;min-height:0;font-weight:400;border-top:1px sol
 footer .legal p{margin:0}
 footer .legal p+p{margin-top:5px}
 @media(max-width:650px){footer .wrap.legal{font-size:12px}}
+
+.explore[data-view="3"]{--tone:#ffd4a1}
+.tabs button{white-space:nowrap;min-height:44px}
+@media(max-width:760px){.tabs button{padding:10px 12px;font-size:14px;gap:6px}}
+@media(max-width:520px){
+ .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;width:min(100%,355px);border-radius:26px;padding:4px}
+ .tabs button{padding:9px 3px;font-size:clamp(12px,3.65vw,14px);gap:5px}
+ .tabs svg{display:block;width:16px;height:16px;flex-shrink:0}
+}
 </style>
 <style>
 footer .wrap.contact{display:flex;min-height:0;flex-wrap:wrap;gap:12px 28px;margin-top:-24px;padding-bottom:28px;font-size:14px;line-height:1.5}
@@ -191,6 +200,7 @@ footer .wrap.contact{display:flex;min-height:0;flex-wrap:wrap;gap:12px 28px;marg
 <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
 <symbol id="document" viewBox="0 0 24 24"><path d="M5 2h10l5 5v15H5zM14 2v6h6M9 12h7m-7 4h5"/></symbol>
 <symbol id="sheet" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><path d="M3 9h18M3 15h18M9 4v16"/></symbol>
+<symbol id="presentation" viewBox="0 0 24 24"><path d="M2 3h20M4 3v13h16V3M12 16v3l-5 3m5-3 5 3"/><path d="M10 7v5l4-2.5Z"/></symbol>
 <symbol id="pdf" viewBox="0 0 24 24"><path d="M4 2h10l6 6v14H4zM14 2v6h6M7 17c5-7 5-7 5-3s2 2 5-1"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
 </svg>
@@ -215,7 +225,7 @@ footer .wrap.contact{display:flex;min-height:0;flex-wrap:wrap;gap:12px 28px;marg
 <div class="specs">Free <b>·</b> Windows x64</div></div>
 </div>
 </div>
-<div class="art"><img src="assets/suite.svg" width="660" height="568" alt="The Friars Office app icon with a document, a spreadsheet and a PDF"></div>
+<div class="art"><img src="assets/suite-four.svg" width="660" height="568" alt="The Friars Office app icon with a document, a spreadsheet, a presentation and a PDF"></div>
 </main>
 </div>
 <section class="benefits wrap" aria-label="Highlights">
@@ -234,6 +244,7 @@ footer .wrap.contact{display:flex;min-height:0;flex-wrap:wrap;gap:12px 28px;marg
 <button role="tab" aria-selected="true" aria-controls="example" id="documents"><svg aria-hidden="true"><use href="#document"/></svg>Documents</button>
 <button role="tab" aria-selected="false" tabindex="-1" aria-controls="example" id="spreadsheets"><svg aria-hidden="true"><use href="#sheet"/></svg>Spreadsheets</button>
 <button role="tab" aria-selected="false" tabindex="-1" aria-controls="example" id="pdfs"><svg aria-hidden="true"><use href="#pdf"/></svg>PDFs</button>
+<button role="tab" aria-selected="false" tabindex="-1" aria-controls="example" id="slides"><svg aria-hidden="true"><use href="#presentation"/></svg>Slides</button>
 </div>
 <div role="tabpanel" id="example" aria-labelledby="documents" tabindex="0">
 <p id="description">Write a report, track edits and share it as a .docx file.</p>
@@ -302,7 +313,7 @@ footer .wrap.contact{display:flex;min-height:0;flex-wrap:wrap;gap:12px 28px;marg
 <a class="download" id="download-win" href="https://github.com/Friars-Technologies/friars-office-releases/releases/download/windows-x64/Friars-Office-1.1.20-Windows-x64.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
 <a href="#install" data-platform="win">Windows installation guide <svg><use href="#arrow"/></svg></a>
 </dialog>
-<template id="views"><img src="assets/sheet.jpg" alt="Two sales charts and a monthly sales table in the spreadsheet editor"><img src="assets/pdf.jpg" alt="A holiday brochure in the PDF editor with tools for signing, editing and highlighting"></template>
-<script src="site.js"></script>
+<template id="views"><img src="assets/sheet.jpg" alt="Two sales charts and a monthly sales table in the spreadsheet editor"><img src="assets/pdf.jpg" alt="A holiday brochure in the PDF editor with tools for signing, editing and highlighting"><img src="assets/slides.jpg" alt="The next wave, a five-slide presentation in Friars Slides with slide thumbnails and theme options"></template>
+<script src="site.js?v=120-slides"></script>
 </body>
 </html>
